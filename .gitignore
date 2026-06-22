@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+
+venv/
+env/
+.venv/
+ENV/
+
+# Generated outputs (these are produced by the script, not source)
+output/*.csv
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# spaCy model cache (if installed locally, no need to version it)
+*.whl
