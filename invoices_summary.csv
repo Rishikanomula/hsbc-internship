@@ -1,0 +1,5 @@
+File,Vendor,Invoice Number,Invoice Date,Customer Name,Total Amount,Line Items Found,Warnings
+invoice_1.pdf,Acme Corp,INV-2024-001,12 Jan 2024,Estelle Darcy,2450.0,6,spaCy/NER not available - using regex/pattern matching only.
+invoice_2.pdf,TechSupplies,INV-2024-002,18 Jan 2024,Gabriel Camelchowder,52500.0,6,spaCy/NER not available - using regex/pattern matching only.
+invoice_3.pdf,Nimbus Logistics Pvt Ltd,INV-2024-003,03 Feb 2024,Riya Sharma,9100.0,3,spaCy/NER not available - using regex/pattern matching only.
+invoice_4.pdf,BrightWave Consulting,INV-2024-004,27 Feb 2024,Daniel Cho,20500.0,2,spaCy/NER not available - using regex/pattern matching only.

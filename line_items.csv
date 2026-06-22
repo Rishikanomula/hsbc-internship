@@ -1,0 +1,4 @@
+Invoice Number,Vendor,Description,Qty,Unit Price,Line Total
+INV-2024-003,Nimbus Logistics Pvt Ltd,Warehouse Storage Fee,2,2000.0,4000.0
+INV-2024-003,Nimbus Logistics Pvt Ltd,Freight Charges,1,4500.0,4500.0
+INV-2024-003,Nimbus Logistics Pvt Ltd,Packaging Materials,5,120.0,600.0
